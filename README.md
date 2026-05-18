@@ -29,7 +29,7 @@ IONA is not a Linux distribution or a hardened fork of an existing OS. It is a n
 
 ## The Ecosystem
 
-IONA is composed of seven core, interconnected technologies.
+IONA is composed of seven core, interconnected technologies, each a critical pillar of the larger vision.
 
 | Repository | Function |
 | :--- | :--- |
@@ -43,6 +43,26 @@ IONA is composed of seven core, interconnected technologies.
 
 ---
 
+## Functional Domains
+
+The IONA ecosystem spans over 20 major functional sectors, organized across more than 1,000 directories and ~5,800 files.
+
+| Domain | Key Components |
+| :--- | :--- |
+| **Core Kernel** | arch (x86_64, aarch64), kernel (boot, interrupts, syscalls), mm (memory management), sched (EDF, CFS), process (fork/exec, IPC) |
+| **Security Foundation** | post-quantum cryptography (Dilithium3, Kyber-768, SPHINCS+), enclave, keystore, ASLR, secure boot, seccomp, sandbox |
+| **Drivers & Hardware** | GPU/AMD (RDNA2 driver, Vulkan ICD), NVMe, AHCI, USB (xHCI, hotplug), network (e1000, i225, WiFi), ACPI, audio, Bluetooth |
+| **Filesystem & Storage** | IONAFS (custom FS with WAL, encryption), VFS, procfs, devfs, FAT32, ext4, LUKS, encrypted storage, distributed storage |
+| **Network Stack** | TCP/UDP, IPv4/IPv6, DNS, DHCP, TLS 1.3, WireGuard, SSH, mesh (P2P, onion, DHT), QUIC, WebSocket, WebRTC, BitTorrent, IPFS, Tor |
+| **AI & Intelligence** | local LLM (INT4 quantized, GPU-accelerated), AI agent (ReAct pattern, tool use, multi-device sync), proactive monitoring, RAG, Whisper, vision |
+| **GUI & Desktop** | compositor (glassmorphism, 120fps), window manager (tiling, floating), shell, launcher, taskbar, apps (browser, editor, wallet, terminal) |
+| **Compatibility Layer** | Windows (Win32 API, GDI, threading, DLL loader), Linux (~300 syscalls, X11, SDL2), DirectX (D3D9-12, DXBC→SPIR-V), Vulkan (ICD loader) |
+| **Blockchain L1** | BFT consensus, DAG-based, fast finality, EVM (40+ opcodes), ZK-EVM, on-chain governance, validator management, slashing |
+| **Sovereign Applications** | banking, treasury, financial markets, government services, judiciary, healthcare, defense, energy, water, nuclear safety, space operations |
+| **Development & Tooling** | build systems, CI/CD, reproducible builds, devtools (git, LSP, debugger, profiler), tests (unit, integration, fuzz, ACVP vectors), SDK, package manager |
+
+---
+
 ## Project at a Glance
 
 | Metric | Data |
@@ -50,7 +70,7 @@ IONA is composed of seven core, interconnected technologies.
 | **Total Size** | Over **7 GB** of data, including source, binaries, graphics, and NIST test vectors |
 | **Total Files** | **~5,800** files |
 | **Organization** | Over **1,000** folders, representing distinct functional modules |
-| **Functional Domains** | Over **20** major sectors covered, from defense and finance to healthcare and energy |
+| **Functional Sectors** | Over **20** major sectors covered, from defense and finance to healthcare and energy |
 | **Primary Language** | ~90% Rust, with additional components in Python, Shell, and C |
 
 ---
