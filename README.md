@@ -1,38 +1,69 @@
-# IONA
+# IONA — The Sovereign Digital Ecosystem
 
-**A complete sovereign digital ecosystem, built from scratch by a single founder over 10 years.**
+> **Building a complete sovereign digital ecosystem — OS (PC + Phone), L1 blockchain, programming languages, and AI — from scratch.**
 
-IONA is more than an operating system. It is a full-stack, post-quantum, sovereign computing
-platform — encompassing a bare-metal OS kernel, a mobile OS, a Layer 1 blockchain, custom
-programming languages, and on-device AI.
+IONA is an integrated, bare-metal operating system and Layer 1 blockchain ecosystem, architected and implemented by a single founder. It provides a verifiably secure, fully autonomous digital infrastructure designed to eliminate dependence on foreign-controlled software and hardware supply chains.
 
-## Why IONA
+**Mission:** To provide a single, cohesive, and audited alternative to the current digital monoculture, enabling true sovereignty for nations, critical infrastructure, and individuals.
 
-- **Built from scratch** — No Linux. No BSD. No Windows. Own kernel, own filesystem, own GUI.
-- **Post-quantum secure** — Dilithium3, Kyber-768, SPHINCS+ integrated at the OS level.
-- **Dual-use by design** — Consumer, enterprise, and government-grade security.
-- **Full binary compatibility** — Run Windows (.exe) and Linux (ELF) apps natively.
-- **AI-native** — On-device LLM, GPU-accelerated, no cloud.
-- **Sovereign by default** — No telemetry, no cloud dependency, no foreign code.
+---
 
-## Our Repositories
+## Executive Summary
 
-| Repository | Description |
+IONA is not a Linux distribution or a hardened fork of an existing OS. It is a new architecture, written entirely from scratch in Rust, that integrates a memory-safe kernel, a post-quantum L1 blockchain, an autonomous AI agent, and custom systems programming languages into a single, unified platform. The project represents over a decade of focused R&D and over half a million lines of original code, entirely self-funded.
+
+---
+
+## Key Differentiators
+
+| Capability | Description |
 | :--- | :--- |
-| [Iona-OS](https://github.com/Ionablokchain/Iona-OS) | Sovereign desktop OS kernel (x86_64, Rust) |
-| [Iona-os-phone](https://github.com/Ionablokchain/Iona-os-phone) | Sovereign mobile OS (ARM64, Rust) |
-| [Iona-protocol](https://github.com/Ionablokchain/Iona-protocol) | Security-first L1 blockchain protocol |
-| [Carpel](https://github.com/Ionablokchain/carpel-lang) | A safer systems language without ceremony |
-| [Flux](https://github.com/Ionablokchain/Flux) | A temporal-quantum programming language |
-| [Nihilo OS](https://github.com/Ionablokchain/-Nihilo-OS) | The next paradigm — an OS without files |
+| **Zero-Trust Architecture** | Own kernel, own filesystem (IONAFS), own network stack. No Linux, BSD, or Windows heritage. |
+| **Post-Quantum Security by Default** | NIST-standardized algorithms (Dilithium3, Kyber-768, SPHINCS+) integrated at the system level. |
+| **Full Legacy Compatibility** | Runs existing Windows (.exe) and Linux (ELF) applications natively, ensuring operational continuity. |
+| **Sovereign AI** | On-device, private AI agent using a local 7B LLM, capable of proactive system monitoring and kernel-level self-healing. |
+| **Integrated L1 Protocol** | Native blockchain with EVM compatibility, DAG-based consensus, and constitutional on-chain governance. |
+| **Dual-Use by Design** | Hardened kernel, air-gap capability, and encrypted mesh networking for consumer, enterprise, and defense applications. |
+
+---
+
+## The Ecosystem
+
+IONA is composed of seven core, interconnected technologies.
+
+| Repository | Function |
+| :--- | :--- |
+| **[Iona-OS](https://github.com/Ionablokchain/Iona-OS)** | The sovereign desktop kernel (x86_64), with a custom GUI, browser, and full development toolchain. |
+| **[Iona-OS-Phone](https://github.com/Ionablokchain/Iona-OS-Phone)** | A complete sovereign mobile OS (ARM64), with native hardware drivers and a premium user interface. |
+| **[Iona-AI](https://github.com/Ionablokchain/Iona-AI)** | The autonomous agent system with deep OS integration, self-healing capabilities, and multi-device sync. |
+| **[Iona-protocol](https://github.com/Ionablokchain/Iona-protocol)** | The security-first L1 blockchain for sovereign digital transactions and governance. |
+| **[Carpel](https://github.com/Ionablokchain/carpel-lang)** | A new systems programming language that makes safe, low-level development accessible and productive. |
+| **[Flux](https://github.com/Ionablokchain/Flux)** | An experimental temporal-quantum language exploring the frontiers of a new computing paradigm. |
+| **[-Nihilo-OS](https://github.com/Ionablokchain/-Nihilo-OS)** | A radical proof-of-concept for an OS without files, built on the principles of causal probability. |
+
+---
+
+## Project at a Glance
+
+| Metric | Data |
+| :--- | :--- |
+| **Total Size** | Over **7 GB** of data, including source, binaries, graphics, and NIST test vectors |
+| **Total Files** | **~5,800** files |
+| **Organization** | Over **1,000** folders, representing distinct functional modules |
+| **Functional Domains** | Over **20** major sectors covered, from defense and finance to healthcare and energy |
+| **Primary Language** | ~90% Rust, with additional components in Python, Shell, and C |
+
+---
 
 ## About the Founder
 
-Eric Bulai is the sole architect and developer behind the entire IONA ecosystem.
-Over the past decade, he has personally written over 600,000 lines of Rust code
-spanning kernels, drivers, GUI, blockchain, AI, and programming languages —
-entirely self-funded and without external investment.
+**Eric Bulai** is the sole architect and developer of the IONA ecosystem. Over a decade of self-funded, focused execution, he has personally designed and implemented every component of the platform, from low-level kernel drivers to the high-level AI agent and blockchain protocol. His work demonstrates a rare and comprehensive mastery of the entire computing stack.
+
+---
 
 ## Contact
 
-For inquiries, demos, or partnership opportunities: **ericbulai@gmail.com**
+IONA is currently in a pre-release stage. Live demonstrations can be arranged for qualified strategic partners, investors, and government agencies.
+
+**Contact:** ericbulai@gmail.com
+**Website:** [www.iona-protocol.org](https://www.iona-protocol.org)
